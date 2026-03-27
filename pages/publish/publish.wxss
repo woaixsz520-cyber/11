@@ -1,0 +1,21 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+
+.field, .input, .textarea {
+  border: 1rpx solid #e3e7ed;
+  border-radius: 12rpx;
+  padding: 16rpx;
+  background: #fff;
+}
+
+.textarea {
+  min-height: 220rpx;
+}
+
+.tips {
+  color: #777;
+  line-height: 1.6;
+}
